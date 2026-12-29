@@ -1,0 +1,10 @@
+0-14 m/s: goal 2, caught 2, parried 0, hits somebody 0, other 4 | no reaction 0 (goal 0)
+14-22 m/s: goal 3, caught 0, parried 0, hits somebody 1, other 0 | no reaction 0 (goal 0)
+22+ m/s: goal 10, caught 7, parried 2, hits somebody 7, other 1 | no reaction 0 (goal 0)
+at the keeper's body (<0.7 m): goal 0, caught 2, parried 0, body 1
+goals without a reaction: busy 0, thinking 0, point-blank 0, other 0
+39 balls on target, 0.94 goals per match
+goals: at the body 0, hardly moved 2, dived less than 2 m away 1, far away 12 | rebounds off another player 6
+dives after 0.05 s, for shots that take 0.60 s
+loose ball beside a keeper standing still > 0.4 s: 0 (diving 0, in another clip 0, penalised 0, gives it up 0, other 0)
+keeper: ok
