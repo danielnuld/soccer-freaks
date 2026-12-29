@@ -53,6 +53,10 @@ make iso
 
 La imagen del disco queda en `out/`. Funciona con cualquier cargador que acepte ISO y en PCSX2.
 
+## Autor
+
+Daniel Noé. Videos de este y otros proyectos de PS2 en [youtube.com/@danielnuld](https://www.youtube.com/@danielnuld).
+
 ## Aviso legal
 
 Proyecto gratuito hecho por gusto. No se vende y no está afiliado ni respaldado por Sony, FIFA ni ninguna federación,

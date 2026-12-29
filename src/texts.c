@@ -67,6 +67,8 @@ static const char *const TEXTS[TEXTS_COUNT][LANGUAGES] = {
         "In the cup it counts as a 0-3 loss",
         "Na copa conta como derrota por 0-3",
     },
+    [TXT_CREDIT_AUTHOR]  = {"Un juego de", "A game by", "Um jogo de"},
+    [TXT_CREDIT_BODIES]  = {"Cuerpos base", "Base Bodies", "Corpos base"},
     [TXT_CREDIT_CAPTURE] = {"Captura de movimiento", "Motion Capture", "Captura de movimento"},
     [TXT_CREDIT_BICYCLE] = {"Chilena", "Bicycle Kick", "Bicicleta"},
     [TXT_CREDIT_TRAP]    = {"Control y pase", "Control and Passing", "Domínio e passe"},

@@ -53,6 +53,10 @@ The disc image is left in `out/`. It runs from any loader that takes ISO files a
 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) explains how the code is organised and
 [CONTRIBUTING.md](CONTRIBUTING.md) how to check a change.
 
+## Author
+
+Daniel Noé. Videos of this and other PS2 projects on [youtube.com/@danielnuld](https://www.youtube.com/@danielnuld).
+
 ## Legal
 
 A free fan project. It is not sold, and it is not affiliated with or endorsed by Sony, FIFA, any federation, club or

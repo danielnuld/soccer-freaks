@@ -620,24 +620,33 @@ void page_options(int keys)
 
 /* ---- credits ---- */
 
+static void draw_author(void)
+{
+    float shown = ease_smooth(menu.t * 3);
+    draw_text(text(TXT_CREDIT_AUTHOR), 306, 89, 11, CREAM, shown, ALIGN_CENTER, FONT_PLAIN, 300);
+    draw_text("DANIEL NOÉ", 306, 107, 25, GOLD, shown, ALIGN_CENTER, FONT_AUTO, 400);
+    draw_text("YouTube: danielnuld", 306, 138, 14, CREAM, shown, ALIGN_CENTER, FONT_PLAIN, 400);
+}
+
 void page_credits(int keys)
 {
     static const struct {
         short what;
         const char *who;
-    } CREDITS[] = {{TXT_CREDIT_CAPTURE, "mocap.cs.cmu.edu (NSF EIA-0196217)"},
+    } CREDITS[] = {{TXT_CREDIT_BODIES, "Quaternius (CC0)"},
+                   {TXT_CREDIT_CAPTURE, "mocap.cs.cmu.edu (NSF EIA-0196217)"},
                    {TXT_C_SLIDE, "Progressive Soccer"},
                    {TXT_CREDIT_BICYCLE, "Ercio Novaes"},
                    {TXT_POSITION, "Tony Dibs, AtlantaFireUnited"},
                    {TXT_C_SKILL, "Football Sage Sunao Takanashi"},
                    {TXT_CREDIT_TRAP, "FDB Soccer"},
-                   {TXT_CELEBRATIONS + 9, "KAROL G NOTICIAS"},
                    {TXT_CREDIT_FONT, "Ubuntu Condensed (UFL 1.0)"}};
     draw_background(ENTRY_COLORS[ENTRY_OPTIONS][0], ENTRY_COLORS[ENTRY_OPTIONS][1], 320, 224);
     draw_title(text(TXT_CREDITS), menu.t);
     draw_panel(30, 84, 540, 306, PURPLE, 3);
+    draw_author();
     for (int i = 0; i < (int)(sizeof CREDITS / sizeof *CREDITS); i++) {
-        float shown = ease_smooth(menu.t * 3 - i * .15f), y = 96 + i * 29, x = 92 - i * 5.8f;
+        float shown = ease_smooth(menu.t * 3 - i * .15f), y = 168 + i * 24, x = 78 - i * 4.8f;
         draw_text(text(CREDITS[i].what), x, y, 13, GOLD, shown, ALIGN_LEFT, FONT_PLAIN, 190);
         draw_text(CREDITS[i].who, x + 200, y, 13, CREAM, shown, ALIGN_LEFT, FONT_PLAIN, 280);
     }

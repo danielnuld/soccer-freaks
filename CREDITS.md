@@ -1,6 +1,7 @@
 # Credits
 
-Game, stadiums, clothes, sounds and drawings: Daniel Noé.
+**Daniel Noé** ([danielnuld on YouTube](https://www.youtube.com/@danielnuld)): game, stadiums, clothes, sounds and
+drawings.
 
 ## Models
 
@@ -23,7 +24,6 @@ These clips are under Creative Commons Attribution (CC BY). Only the movement wa
 | Elastico | <https://youtu.be/_vTvKzV-c4Y> | Football Sage Sunao Takanashi |
 | Step-over | <https://youtu.be/ff4lxGyhoL0> | Football Sage Sunao Takanashi |
 | Control and pass | <https://youtu.be/nMFFUX40I1Q> | FDB Soccer |
-| "China" dance | <https://youtu.be/hy6WOIbaDs4> | KAROL G NOTICIAS |
 
 The other celebrations imitate well-known gestures: they were posed by hand while watching public videos of them. No
 footage, image or sound from those videos is included.
